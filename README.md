@@ -22,4 +22,4 @@ verification; the agents speed up writing and reviewing code.
 **The lesson I value most:** in May 2026 I found that 99% of the trades in my database were simulations, not real
 ones — the great results were an illusion. Since then: nothing goes live without being measured.
 
-📫 [linkedin.com/in/kokalito](https://www.linkedin.com/in/kokalito)
+📫 [kostadin@nasheto.app](mailto:kostadin@nasheto.app) · [linkedin.com/in/kokalito](https://www.linkedin.com/in/kokalito) · [About me & CV](https://nasheto.app/kostadin)
